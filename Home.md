@@ -14,5 +14,9 @@
     - sm4 com o formulario simples que pede nome e email obrigatórios e um botão enviar;
     - no mesmo sm4, uma lista de telefones fictícios;
     - sm4 seguinte foi feito como a alternativa de <br> para alinhar com a primeira lista, já que os containers deram problemas de alinhamento com a imagem do próximo sm4;
-    - no ultimo sm4, uma inserção da imagem do "logo" da empresa
-  
+    - no ultimo sm4, uma inserção da imagem do "logo" da empresa;
+  *galeria
+    - Utilização da class "gallery" e css hover e img;
+    - Seis imagens de "logo" no container sm-12;
+  *sobre
+    -texto Lorem Ipsum;
