@@ -10,13 +10,13 @@
     - As alturas foram definidas conforme a inserção das imagens;
     - Houve formatação do tamanho das imagens no Photoshop;
     - Não houve grandes dificuldade na formatação dos containers conforme o formato B-2 dos wireframes solicitados;
-  *form:
+  * form:
     - sm4 com o formulario simples que pede nome e email obrigatórios e um botão enviar;
     - no mesmo sm4, uma lista de telefones fictícios;
     - sm4 seguinte foi feito como a alternativa de <br> para alinhar com a primeira lista, já que os containers deram problemas de alinhamento com a imagem do próximo sm4;
     - no ultimo sm4, uma inserção da imagem do "logo" da empresa;
-  *galeria
+  * galeria
     - Utilização da class "gallery" e css hover e img;
     - Seis imagens de "logo" no container sm-12;
-  *sobre
+  * sobre
     -texto Lorem Ipsum;
