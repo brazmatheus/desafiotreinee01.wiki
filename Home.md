@@ -19,4 +19,4 @@
     - Utilização da class "gallery" e css hover e img;
     - Seis imagens de "logo" no container sm-12;
   * sobre
-    -texto Lorem Ipsum;
+    - texto Lorem Ipsum;
